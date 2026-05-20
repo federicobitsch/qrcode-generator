@@ -1,0 +1,120 @@
+/* =========================================
+                (DARKOR TECH)
+   ========================================= */
+:root {
+  /* Colores Base */
+  --color-bg-dark: #121212;
+  --color-bg-card: #1f1f1f;
+  
+
+  --color-primary: #dc2626;
+  --color-primary-hover: #b91c1c;
+
+  --color-text: #f8fafc;
+  --color-text-muted: #9ca3af;
+  --color-border: #334155;
+}
+
+/* =========================================
+   ESTRUCTURA PRINCIPAL
+   ========================================= */
+body {
+  background-color: var(--color-bg-dark);
+  color: var(--color-text);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column; 
+  align-items: center;
+  justify-content: center;
+  position: relative; 
+  padding-bottom: 80px; 
+}
+
+/* =========================================
+   TARJETA Y FORMULARIO (MÁS GRANDES)
+   ========================================= */
+.card-qr {
+  background-color: var(--color-bg-card);
+  border: 1px solid var(--color-border);
+  border-radius: 16px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.6); /* Sombra más fuerte y elegante */
+  padding: 3rem !important; 
+}
+
+.form-control-custom {
+  background-color: var(--color-bg-dark);
+  border: 1px solid rgba(156, 24, 24, 0.3);
+  color: var(--color-text);
+  padding: 0.85rem 1rem; 
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.form-control-custom:focus {
+  background-color: var(--color-bg-dark);
+  border-color: var(--color-primary);
+  color: var(--color-text);
+  box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.25);
+  outline: none;
+}
+
+.form-control-custom::placeholder {
+  color: var(--color-text-muted);
+  opacity: 0.5;
+}
+
+.btn-generate {
+  background-color: var(--color-primary);
+  color: white;
+  font-weight: 600;
+  border: none;
+  padding: 0.85rem; /
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.btn-generate:hover {
+  background-color: var(--color-primary-hover);
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 0 15px rgba(220, 38, 38, 0.4);
+}
+
+/* =========================================
+   ZONA DEL CÓDIGO QR
+   ========================================= */
+#qrcode {
+  min-height: 300px; 
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 1.5rem;
+}
+
+#qrcode img {
+  border: 12px solid white; 
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+  max-width: 100%;
+  height: auto;
+}
+
+/* =========================================
+   FOOTER UNIVERSAL DARKOR TECH
+   ========================================= */
+.footer-darkor {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  text-align: center;
+  padding: 1.5rem 0;
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+  border-top: 1px solid rgba(255, 255, 255, 0.05); 
+  letter-spacing: 1px;
+}
+
+.footer-darkor span {
+  color: var(--color-primary); 
+  font-weight: 700;
+}
